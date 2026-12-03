@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-02T11:54:25+00:00",
+  "generado": "2026-12-03T15:57:51+00:00",
   "fuentes": {
     "bcrp": "Banco Central de Reserva del Perú, estadisticas.bcrp.gob.pe",
     "comtrade": "UN Comtrade, comtradeplus.un.org",
@@ -499,6 +499,10 @@
       {
         "fecha": "2026-11-30",
         "valor": 12177.0
+      },
+      {
+        "fecha": "2026-12-01",
+        "valor": 12292.0
       }
     ],
     "mensual": [
@@ -652,10 +656,10 @@
       }
     ],
     "ultimo": {
-      "fecha": "2026-11-30",
-      "valor": 12177.0
+      "fecha": "2026-12-01",
+      "valor": 12292.0
     },
-    "var_semanal_pct": 0.1
+    "var_semanal_pct": 2.14
   },
   "plata": {
     "unidad": "US$/oz troy",
@@ -1151,6 +1155,10 @@
       {
         "fecha": "2026-11-30",
         "valor": 42.96
+      },
+      {
+        "fecha": "2026-12-01",
+        "valor": 43.14
       }
     ],
     "mensual": [
@@ -1304,10 +1312,10 @@
       }
     ],
     "ultimo": {
-      "fecha": "2026-11-30",
-      "valor": 42.96
+      "fecha": "2026-12-01",
+      "valor": 43.14
     },
-    "var_semanal_pct": -0.22
+    "var_semanal_pct": 5.56
   },
   "oro": {
     "unidad": "US$/oz troy",
@@ -1803,6 +1811,10 @@
       {
         "fecha": "2026-11-30",
         "valor": 3626.53
+      },
+      {
+        "fecha": "2026-12-01",
+        "valor": 3607.34
       }
     ],
     "mensual": [
@@ -1956,10 +1968,10 @@
       }
     ],
     "ultimo": {
-      "fecha": "2026-11-30",
-      "valor": 3626.53
+      "fecha": "2026-12-01",
+      "valor": 3607.34
     },
-    "var_semanal_pct": -0.22
+    "var_semanal_pct": 1.42
   },
   "litio_exportaciones": [
     {
@@ -2556,14 +2568,10 @@
       "nombre": "Dólar observado",
       "unidad": "CLP/US$",
       "ultimo": {
-        "fecha": "2026-12-02",
-        "valor": 1031.93
+        "fecha": "2026-12-03",
+        "valor": 1024.61
       },
       "serie": [
-        {
-          "fecha": "2025-04-25",
-          "valor": 937.81
-        },
         {
           "fecha": "2025-04-28",
           "valor": 936.74
@@ -4159,6 +4167,10 @@
         {
           "fecha": "2026-12-02",
           "valor": 1031.93
+        },
+        {
+          "fecha": "2026-12-03",
+          "valor": 1024.61
         }
       ]
     },
@@ -4167,14 +4179,10 @@
       "nombre": "Precio del cobre refinado BML (Banco Central de Chile)",
       "unidad": "US$/lb",
       "ultimo": {
-        "fecha": "2026-12-02",
-        "valor": 5.4835
+        "fecha": "2026-12-03",
+        "valor": 5.5588
       },
       "serie": [
-        {
-          "fecha": "2025-04-25",
-          "valor": 4.2472
-        },
         {
           "fecha": "2025-04-28",
           "valor": 4.2633
@@ -5770,6 +5778,10 @@
         {
           "fecha": "2026-12-02",
           "valor": 5.4835
+        },
+        {
+          "fecha": "2026-12-03",
+          "valor": 5.5588
         }
       ]
     }
