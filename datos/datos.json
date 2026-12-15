@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12T06:38:37+00:00",
+  "generado": "2026-12-15T10:54:47+00:00",
   "fuentes": {
     "bcrp": "Banco Central de Reserva del Perú, estadisticas.bcrp.gob.pe",
     "comtrade": "UN Comtrade, comtradeplus.un.org",
@@ -2652,18 +2652,10 @@
       "nombre": "Dólar observado",
       "unidad": "CLP/US$",
       "ultimo": {
-        "fecha": "2026-12-11",
-        "valor": 1029.09
+        "fecha": "2026-12-15",
+        "valor": 1030.7
       },
       "serie": [
-        {
-          "fecha": "2025-05-06",
-          "valor": 940.18
-        },
-        {
-          "fecha": "2025-05-07",
-          "valor": 939.67
-        },
         {
           "fecha": "2025-05-08",
           "valor": 945.44
@@ -4255,6 +4247,14 @@
         {
           "fecha": "2026-12-11",
           "valor": 1029.09
+        },
+        {
+          "fecha": "2026-12-14",
+          "valor": 1031.2
+        },
+        {
+          "fecha": "2026-12-15",
+          "valor": 1030.7
         }
       ]
     },
@@ -4263,18 +4263,10 @@
       "nombre": "Precio del cobre refinado BML (Banco Central de Chile)",
       "unidad": "US$/lb",
       "ultimo": {
-        "fecha": "2026-12-11",
-        "valor": 5.5832
+        "fecha": "2026-12-15",
+        "valor": 5.3847
       },
       "serie": [
-        {
-          "fecha": "2025-05-06",
-          "valor": 4.2573
-        },
-        {
-          "fecha": "2025-05-07",
-          "valor": 4.2573
-        },
         {
           "fecha": "2025-05-08",
           "valor": 4.3363
@@ -5866,6 +5858,14 @@
         {
           "fecha": "2026-12-11",
           "valor": 5.5832
+        },
+        {
+          "fecha": "2026-12-14",
+          "valor": 5.4791
+        },
+        {
+          "fecha": "2026-12-15",
+          "valor": 5.3847
         }
       ]
     }
