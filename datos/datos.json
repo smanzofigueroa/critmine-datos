@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T23:33:56+00:00",
+  "generado": "2026-12-31T20:37:38+00:00",
   "fuentes": {
     "bcrp": "Banco Central de Reserva del Perú, estadisticas.bcrp.gob.pe",
     "comtrade": "UN Comtrade, comtradeplus.un.org",
@@ -583,6 +583,10 @@
       {
         "fecha": "2026-12-29",
         "valor": 11926.0
+      },
+      {
+        "fecha": "2026-12-30",
+        "valor": 11985.0
       }
     ],
     "mensual": [
@@ -740,10 +744,10 @@
       }
     ],
     "ultimo": {
-      "fecha": "2026-12-29",
-      "valor": 11926.0
+      "fecha": "2026-12-30",
+      "valor": 11985.0
     },
-    "var_semanal_pct": 0.57
+    "var_semanal_pct": 1.2
   },
   "plata": {
     "unidad": "US$/oz troy",
@@ -1323,6 +1327,10 @@
       {
         "fecha": "2026-12-29",
         "valor": 41.15
+      },
+      {
+        "fecha": "2026-12-30",
+        "valor": 40.47
       }
     ],
     "mensual": [
@@ -1480,10 +1488,10 @@
       }
     ],
     "ultimo": {
-      "fecha": "2026-12-29",
-      "valor": 41.15
+      "fecha": "2026-12-30",
+      "valor": 40.47
     },
-    "var_semanal_pct": -0.89
+    "var_semanal_pct": -3.73
   },
   "oro": {
     "unidad": "US$/oz troy",
@@ -2063,6 +2071,10 @@
       {
         "fecha": "2026-12-29",
         "valor": 3543.13
+      },
+      {
+        "fecha": "2026-12-30",
+        "valor": 3525.35
       }
     ],
     "mensual": [
@@ -2220,10 +2232,10 @@
       }
     ],
     "ultimo": {
-      "fecha": "2026-12-29",
-      "valor": 3543.13
+      "fecha": "2026-12-30",
+      "valor": 3525.35
     },
-    "var_semanal_pct": -1.57
+    "var_semanal_pct": -2.75
   },
   "litio_exportaciones": [
     {
